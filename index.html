@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>365 Days of Love ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+        <source src="Nothing Gonna Change My Love For You (Lyric) -TRUE LOVE.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Music Control -->
+    <div class="music-control">
+        <button id="music-toggle" class="music-btn">
+            <i class="fas fa-music"></i>
+        </button>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="heart-loader"></div>
+            <p class="loading-text">Loading our love story...</p>
+        </div>
+    </div>
+
+    <!-- Landing Page -->
+    <section id="landing" class="landing-section">
+        <div class="landing-overlay"></div>
+        <div class="landing-content">
+            <h1 class="main-title typing-effect">Today marks 365 days since you walked into my life...</h1>
+            <p class="subtitle fade-in">Thank you for being here. ❤️</p>
+            <div class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Timeline -->
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <h2 class="section-title">Our Love Story</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>First Day of Reconnecting</h3>
+                        <p class="timeline-date">July 8, 2024</p>
+                        <p class="timeline-description">The day we reconnected and my world changed forever...</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-coffee"></i>
+                        </div>
+                        <h3>Coffee in Soc Son</h3>
+                        <p class="timeline-date">July 29, 2024</p>
+                        <p class="timeline-description">Our first coffee date in Soc Son - where conversations turned into hours of laughter...</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-pray"></i>
+                        </div>
+                        <h3>Thay Pagoda Visit</h3>
+                        <p class="timeline-date">September 10, 2024</p>
+                        <p class="timeline-description">Nguyen Quang Tuyen took me to Thay Pagoda - a spiritual journey together...</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                        <h3>Ha Giang Adventure</h3>
+                        <p class="timeline-date">October 27-29, 2024</p>
+                        <p class="timeline-description">Three magical days exploring the breathtaking landscapes of Ha Giang together...</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <h3>Duong Lam Ancient Village</h3>
+                        <p class="timeline-date">November 24, 2024</p>
+                        <p class="timeline-description">Exploring the historic beauty of Duong Lam ancient village in Son Tay...</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <h3>Cuc Phuong National Park</h3>
+                        <p class="timeline-date">April 25, 2025</p>
+                        <p class="timeline-description">Adventuring through the lush forests and natural wonders of Cuc Phuong...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Our Precious Moments</h2>
+            <input type="file" id="gallery-upload" accept="image/*" multiple style="display:none;" />
+            <button id="add-photo-btn" class="surprise-button" style="margin-bottom:30px;">Add Photo</button>
+            <div class="gallery-grid" id="gallery-grid">
+                <div class="gallery-item" data-caption="This moment captured my heart...">
+                    <button class="gallery-remove" title="Remove photo"><i class="fas fa-trash"></i></button>
+                    <img src="z6882841899961_03376abed5c4f2d5eb8d35fb6c505b78.jpg" alt="Our precious moment 1">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Every day with you is a new adventure...">
+                    <button class="gallery-remove" title="Remove photo"><i class="fas fa-trash"></i></button>
+                    <img src="z6882841944395_934fb559272f2134b574baf672d835bb.jpg" alt="Our precious moment 2">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Your smile lights up my world...">
+                    <button class="gallery-remove" title="Remove photo"><i class="fas fa-trash"></i></button>
+                    <img src="z6882841993615_668f6e76cb9922f46e5af109edb18477.jpg" alt="Our precious moment 3">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Together we're unstoppable...">
+                    <button class="gallery-remove" title="Remove photo"><i class="fas fa-trash"></i></button>
+                    <img src="z6882842038533_54e4213062e7a763de85edd7caae5ec6.jpg" alt="Our precious moment 4">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Beautiful memories together...">
+                    <button class="gallery-remove" title="Remove photo"><i class="fas fa-trash"></i></button>
+                    <img src="z6882842081854_b4f584f257f3536a035185215b81d8a2.jpg" alt="Our precious moment 5">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Our love story continues...">
+                    <button class="gallery-remove" title="Remove photo"><i class="fas fa-trash"></i></button>
+                    <img src="z6882842127405_914c902024293bd13a851644eb65d256.jpg" alt="Our precious moment 6">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Forever and always...">
+                    <button class="gallery-remove" title="Remove photo"><i class="fas fa-trash"></i></button>
+                    <img src="z6882842175642_3df4ab287866c49fbae38077b5de9f61.jpg" alt="Our precious moment 7">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Our journey of love...">
+                    <button class="gallery-remove" title="Remove photo"><i class="fas fa-trash"></i></button>
+                    <img src="z6882842232613_754b8597b5ea15963d1b0692a7b962d3.jpg" alt="Our precious moment 8">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" class="lightbox-content">
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+
+    <!-- Love Letter Section -->
+    <section id="love-letter" class="love-letter-section">
+        <div class="container">
+            <h2 class="section-title">A Letter to You</h2>
+            <div class="letter-content">
+                <div class="letter-paper">
+                    <p class="letter-text">
+                        To My Beloved Chu Quỳnh Hoa,<br><br>
+                        
+                        Today marks a full year since we began our journey together, and my heart is overflowing with emotions I find hard to put into words. But I will try — because you deserve to know just how much you mean to me.<br><br>
+                        
+                        Over the past 365 days, you have become the center of my world. You have been my light during dark days, my calm during storms, and my joy in moments of silence. Every time I look at you, I am reminded of how lucky I am to have met someone so kind, beautiful, understanding, and full of life. Your laughter, your eyes, the way you speak, the way you care — everything about you makes me fall in love over and over again.<br><br>
+                        
+                        We've made so many memories together — each one more precious than the last. I still remember our trips to Hà Giang, Tam Đảo, and Ninh Bình. Not just the breathtaking views, but the way your hand felt in mine as we walked side by side, the way you laughed when I got us lost, the way we found our way back together — not just in the streets, but in life.<br><br>
+                        
+                        You have brought out the best in me. You've seen me at my weakest and still stayed. You've been patient with my flaws, and always encouraged me to grow. Even in the moments when we argued or didn't see eye to eye, I never doubted your love. Those tough times only proved how strong we are — how much we're willing to fight for each other, not against each other.<br><br>
+                        
+                        Sometimes I still wonder what I did to deserve you. You are everything I ever hoped for in a partner — and more. You make me want to be better, love harder, dream bigger, and live deeper. You make ordinary days feel extraordinary, just by being part of them.<br><br>
+                        
+                        I want to thank you, Hoa — for your love, your patience, your warmth, your silly moments, your wisdom, your hugs, your trust. Thank you for choosing me. Thank you for letting me love you.<br><br>
+                        
+                        As we celebrate this special day, I want to make you a promise: I will keep choosing you, every single day, for the rest of my life. No matter what life throws at us — good times or bad, sunshine or rain — I will always be here, holding your hand, just like I did in Hà Giang, in Tam Đảo, in Ninh Bình.<br><br>
+                        
+                        And I hope one day, not too far from now, we'll be standing together — not as two lovers in love, but as husband and wife. I want to build a home with you, grow old with you, and create a life full of laughter, love, and beautiful memories. I want to see you in a wedding dress, glowing with happiness, walking toward me — and I want to whisper, "We made it."<br><br>
+                        
+                        Until that day, and every day after, I will love you with all my heart.<br><br>
+                        
+                        Forever yours,<br>
+                        <span class="signature">Nguyen Quang Tuyen ❤️</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secret Surprise Section -->
+    <section id="surprise" class="surprise-section">
+        <div class="container">
+            <button id="surprise-btn" class="surprise-button">
+                <span>Click here for something special ✨</span>
+                <div class="button-glow"></div>
+            </button>
+            <div id="surprise-content" class="surprise-content hidden">
+                <div class="surprise-message">
+                    <h3>💍 Will You Marry Me? 💍</h3>
+                    <p>Every day with you has been a dream come true. I want to spend the rest of my life making you happy.</p>
+                    <div class="fireworks"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat Box Section -->
+    <section id="chat-section" class="chat-section">
+        <div class="container">
+            <h2 class="section-title">Our Private Chat 💬</h2>
+            <div class="chat-container">
+                <div class="chat-header">
+                    <div class="chat-user-info">
+                        <div class="user-avatar">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="user-details">
+                            <h3>Chu Quỳnh Hoa & Nguyen Quang Tuyen</h3>
+                            <span class="status">Online ❤️</span>
+                        </div>
+                    </div>
+                    <button class="chat-toggle" id="chat-toggle">
+                        <i class="fas fa-comments"></i>
+                    </button>
+                </div>
+                
+                <div class="chat-messages" id="chat-messages">
+                    <div class="message received">
+                        <div class="message-content">
+                            <p>Happy Anniversary, my love! ❤️</p>
+                            <span class="message-time">Just now</span>
+                        </div>
+                    </div>
+                    <div class="message sent">
+                        <div class="message-content">
+                            <p>Thank you for being the most amazing person in my life! 💕</p>
+                            <span class="message-time">Just now</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="chat-input-container">
+                    <div class="chat-input-wrapper">
+                        <input type="text" id="chat-input" placeholder="Type your message here..." maxlength="500">
+                        <button id="send-message" class="send-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="chat-actions">
+                        <button class="action-btn" id="emoji-btn">
+                            <i class="fas fa-smile"></i>
+                        </button>
+                        <button class="action-btn" id="heart-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 - 365 Days of Love ❤️</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
